@@ -1,4 +1,4 @@
-There will be a Macaulay2 workshop at the University of Utah May 7-10, 2016 with the 6th and 11th serving as travel days.  This wiki will be updated as time goes on.  In the meantime, please submit an application if you are interested in attending!
+There will be a Macaulay2 workshop at the University of Utah May 7-10, 2016 with the 6th and 11th serving as travel days.
 
 *[[Utah2016 Announcement and Application]]
 
