@@ -1,0 +1,1 @@
+[[https://github.com/Macaulay2/Workshop-2016-Utah/blob/master/M2-Lab3-Packages.pdf]]
