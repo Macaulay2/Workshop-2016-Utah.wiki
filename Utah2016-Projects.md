@@ -29,7 +29,7 @@ Jeff Sommars
 Jan Verschelde  
 Taylor Brysiewicz  
 
-####Complexes, Spectral Sequences
+####Complexes/Spectral Sequences
 Greg Smith  
 Adam Boocher  
 Claudiu Raicu  
