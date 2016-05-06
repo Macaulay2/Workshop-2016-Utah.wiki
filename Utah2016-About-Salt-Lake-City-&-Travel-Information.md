@@ -32,9 +32,9 @@ Bombay House (hard to get to with public transit, but excellent Indian food)
 
 Skewered Thai (pretty good - and if you order spicy, it's actually spicy!)
 
-Taco Taco (I especially like their veggie burrito) 
+Taco Taco (A restaurant downtown.  A little pricey) I especially like their veggie burrito.
 
-Taco cart in the Sears parking lot on State Street (is surprisingly great and a burrito is only $3)
+Taco cart in the Sears parking lot on State Street (is surprisingly great and a burrito is only $3)  
 
 Squatters (Pub food - large portions and they brew their own beer) 
 
