@@ -9,14 +9,13 @@ Pedro Teixeira
 Javier Carvajal  
 
 #### NCAlgebra / Lex Ideals / Gfan / Polymake
-Courtney Gibbons  
 David Swinarski  
 Katie Ansaldi  
-Erin Bela  
 Roger Dellaca  
 Madeleine Brandt  
 Justin Chen  
 Jay Yang  
+Joao Santos
 
 #### Visualize
 Brandon Stone  
