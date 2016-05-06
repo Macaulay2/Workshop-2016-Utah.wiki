@@ -6,7 +6,6 @@ Daniel Hernandez
 Maral Mostafazadehfard  
 Mordechai Katzman  
 Pedro Teixeira  
-Javier Carvajal  
 
 #### NCAlgebra / Lex Ideals / Gfan / Polymake
 David Swinarski  
