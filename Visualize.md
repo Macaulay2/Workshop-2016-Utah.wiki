@@ -10,8 +10,8 @@ Group members:
 Workshop goals:
 
 ### visGraph
-1. Resize the svg canvas when the user resizes the browser window. (Completed 5/7.)
-2. Don't allow users to enter spaces or illegal characters when modifying names of vertices, since this will cause the graph constructor to not export correctly back to Macaulay2. (Completed 5/7.)
+1. ~~Resize the svg canvas when the user resizes the browser window.~~ (Completed 5/7.)
+2. ~~Don't allow users to enter spaces or illegal characters when modifying names of vertices, since this will cause the graph constructor to not export correctly back to Macaulay2.~~ (Completed 5/7.)
 3. Add option for the neighbors and connected edges of the selected vertex to be highlighted.
 4. Create workaround for 2000 character limit when exporting TikZ code to a javascript alert.
 5. Add isLeaf function which checks whether a selected vertex is a leaf.
