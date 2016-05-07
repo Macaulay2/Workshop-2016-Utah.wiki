@@ -7,8 +7,8 @@ A few suggested algorithms we might wish to try and implement:
 How to choose t? One way could be thinking about Jacobian matrix as follows;
 Suppose that $I=(f_1,...,f_r)$ and jacobian matrix is computable by M2, meaning 
 $J=(\partial f_i/ \partial x_j)_{i,j}$.
-Let $codim I=c$ and set $l=minors(c,J)$.
-$t$ can be chosen among min. gens. of ideal $l$. Let call $l$ jacobian ideal corresponding to $I$.
+Let $codim I=c$ and set $L=minors(c,J)$.
+$t$ can be chosen among min. gens. of ideal $L$. Let call $L$ jacobian ideal corresponding to $I$.
 
 
 
