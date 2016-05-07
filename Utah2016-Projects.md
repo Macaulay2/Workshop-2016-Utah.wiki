@@ -1,12 +1,12 @@
 #### [Positive Characteristic](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/PosChar)
-Robert Walker
-Emily Witt
-David Bruce  
-Matthew Mastroeni  
-Daniel Hernandez  
-Maral Mostafazadehfard  
-Mordechai Katzman  
-Pedro Teixeira  
+* Robert Walker
+* Emily Witt 
+* David Bruce  
+* Matthew Mastroeni  
+* Daniel Hernandez  
+* Maral Mostafazadehfard  
+* Mordechai Katzman  
+* Pedro Teixeira  
   
 #### NCAlgebra / Lex Ideals / Gfan / Polymake
 David Swinarski  
