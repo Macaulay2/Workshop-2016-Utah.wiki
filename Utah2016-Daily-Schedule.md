@@ -8,15 +8,96 @@ Informal social gatherings encouraged
 9:10 "Introduction to M2 Packages"  presentation  
 10:00 Groups begin working on their projects  
 
+<table border="1">
+<tr>
+<td></td>
+<td>Saturday</td>
+<td>Sunday</td>
+<td>Monday</td>
+<td>Tuesday</td>
+</tr>
+<tr>
+<td>7:30-8:30 </td>
+<td rowspan=7></td>
+<td>Breakfast at Hotel</td>
+<td>Breakfast at Hotel</td>
+<td>Breakfast at Hotel</td>
+<td>Breakfast at Hotel</td>
+</tr>
+<tr>
+<td>9:00-10:00</td>
+<td> Introductions and Getting Started</td>
+<td> Presentations</td>
+<td> Presentations </td>
+<td> Presentations </td>
+</tr>
+<tr>
+<td>10:00-10:15</td>
+<td> Break </td>
+<td> Break </td>
+<td> Break </td>
+<td> Break </td>
+</tr>
+<tr>
+<td>10:15-12:15</td>
+<td> Projects  </td>
+<td> Projects </td>
+<td> Projects </td>
+<td> Projects </td>
+</tr>
+<tr>
+<td>12:15-14:30</td>
+<td> Lunch  </td>
+<td> Lunch  </td>
+<td> Lunch </td>
+<td> Lunch </td>
+</tr>
+<tr>
+<td>14:30-15:30</td>
+<td rowspan = 2> Projects</td>
+<td rowspan = 4> Free afternoon</td>
+<td> Presentations</td>
+<td rowspan = 2> Presentations </td>
+</tr>
+<tr>
+<td>15:30-16:15</td>
+<td> Projects </td>
+<td> Projects </td>
+</tr>
+<tr>
+<td>16:15-16:45</td>
+<td> Break </td>
+<td> Break </td>
+<td> Break </td>
+<td> Future of M2 </td>
+</tr>
+<tr>
+<td>16:45-18:00</td>
+<td> Projects </td>
+<td> Projects </td>
+<td> Projects </td>
+<td> Future of M2 & Closing (Finish between 17 and 17:30) </td>
+</tr>
+<tr>
+<td> Dinner on your own </td>
+<td></td>
+<td> Dinner Together</td>
+<td> Dinner on your own </td>
+</tr>
+</table>
 
-##### Saturday Afternoon
+=== Presentation Speakers ===
 
-##### Sunday Morning
-##### Sunday Afternoon
+* Sunday AM
 
-##### Monday Morning
-##### Monday Afternoon
+* Monday AM
 
-##### Tuesday Morning
-##### Tuesday Afternoon
+* Monday PM
 
+* Tuesday AM
+
+* Tuesday PM
+
+=== Location ===
+
+Mathematica Building.  Start in Room 219
