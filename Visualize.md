@@ -9,7 +9,7 @@ Group members:
 
 Workshop goals:
 
-### VisGraph
+### visGraph
 1. Resize the svg canvas when the user resizes the browser window. (Completed 5/7.)
 2. Don't allow users to enter spaces or illegal characters when modifying names of vertices, since this will cause the graph constructor to not export correctly back to Macaulay2. (Completed 5/7.)
 3. Add option for the neighbors and connected edges of the selected vertex to be highlighted.
