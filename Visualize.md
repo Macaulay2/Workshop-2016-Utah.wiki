@@ -17,5 +17,10 @@ Workshop goals:
 5. Add isLeaf function which checks whether a selected vertex is a leaf.
 6. Complete visualize(Graph) documentation.
 
+### visDigraph
+1. Add bootstrap side menu.
+2. Implement server communication with Macaulay2.
+3. Write boolean tests for digraphs.
+
 ### visPoset
 1. Fix the error when trying to use non-numeric labels for vertices (can't compare the symbolic name to the numeric name).
