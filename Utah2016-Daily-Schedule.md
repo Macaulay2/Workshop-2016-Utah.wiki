@@ -18,7 +18,6 @@ Informal social gatherings encouraged
 </tr>
 <tr>
 <td>7:30-8:30 </td>
-<td rowspan=7></td>
 <td>Breakfast at Hotel</td>
 <td>Breakfast at Hotel</td>
 <td>Breakfast at Hotel</td>
