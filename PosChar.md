@@ -11,6 +11,7 @@ A few suggested algorithms we might wish to try and implement:
      2. Define for $I^{\left[\frac{k}{p^e}\right])$.
      3. Define for any real number $\lambda\in \mathbb{R}_{>0}$ by approximating $\lambda$ by rational numbers of the form $k/p^e$ for $e\gg0$. (We will only actually do $\mathbb{Q}_{>0}$.)
 There are probably special cases when we can modify existing code -- i.e. monomial ideals -- where we can make things more efficient.
+
 Some further ideas and definitions for this:
     * Speed up computing $I^[1/p^e]$ and $I^[n]$ when $I$ is a monomial ideal.
     * Setup: Let $R=\mathbb{F}_{p}[x_1,\ldots,x_n]$ and $I\subset R$ be an ideal.
