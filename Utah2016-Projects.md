@@ -1,4 +1,4 @@
-#### [https://github.com/Macaulay2/Workshop-2016-Utah/wiki/PosChar](Positive Characterisitc)
+#### [Positive Characteristic](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/PosChar)
 Robert Walker  
 David Bruce  
 Matthew Mastroeni  
@@ -46,4 +46,3 @@ Benjamin Sung
 Daniel Smolkin  
 Ehsan Tavanfar  
 Andrew Bydlon  
-
