@@ -2,7 +2,7 @@
 Informal social gatherings encouraged
 
 ##### Saturday Morning
-(Depart Guest House around 8:40 am to arrive at Math Department Room XXX by 9:00)
+(Depart Guest House around 8:40 am to arrive at Math Department Room LCB 219 by 9:00)
 
 9:00 Introductory Remarks  
 9:10 "Introduction to M2 Packages"  presentation  
