@@ -8,7 +8,7 @@
 * Mordechai Katzman  
 * Pedro Teixeira  
   
-#### NCAlgebra / Lex Ideals / Gfan / Polymake
+#### [Lex Ideals / Gfan / Polymake](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/LexIdealsGfanPolymake)
 David Swinarski  
 Katie Ansaldi  
 Roger Dellaca  
