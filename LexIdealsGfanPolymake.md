@@ -2,8 +2,8 @@ May 6:
 
 Plan: Madeline and Dave will work on PolymakeInterface and PolyhedralObjects from the Wake Forest 2012 workshop. Justin and Roger will add new stuff to LexIdeals.  
 
-Polymake info from the Wake Forest 2012 workshop wiki: 
 
+The following info was copied and updated from the Wake Forest 2012 workshop wiki: 
 ### Running the Polymake interface on Mac
 
 The current Polymake interface assumes that you can run the command
@@ -16,3 +16,7 @@ in the terminal to run a polymake script. However, this does not work on some Ma
 /Applications/polymake.app/Contents/MacOS/polymake.start2 "$@"
 4. Open a terminal and type the following:
 chmod +x /usr/local/bin/polymake
+
+### PolyhedralObjects and PolymakeInterface
+We updated both packages.  They are running successfully (install, no example errors, pass all checks) in Macaulay2 1.9 on Macs (Madeline and Dave) and also in Macaulay2 1.7 in Linux (Fordham Research Computing Cluster)
+
