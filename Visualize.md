@@ -7,7 +7,7 @@ Group members:
 * Tom Enkosky
 * Branden Stone
 
-Workshop goals:
+## Workshop Goals
 
 ### visGraph
 1. ~~Resize the svg canvas when the user resizes the browser window.~~ (Completed 5/7.)
