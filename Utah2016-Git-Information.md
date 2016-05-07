@@ -5,10 +5,9 @@ First check you have it:  go to a terminal and type which git to see if you have
 
 ## Using Git
 ### These steps only need to be done once. 
-Make a folder (like M2Utah2016) for this workshop using mkdir
-
-Go to the main github page for the workshop.  There you will see an url that starts with https://github.com/... Make a copy of this.  
-Change into the folder you made and type git clone and paste the url you copied and hit enter.  So your command line will look something like 
+1. Make a folder (like M2Utah2016) for this workshop using mkdir
+2. Go to the main github page for the workshop and click on the code tab.  Where it says HTTPS you will see an URL that starts with https://github.com/ (it is much longer than this).  Make a copy of that (Command V, ALt V etc).    
+3. Change into the folder you made and type `git clone` and paste the url you copied and hit enter.  So your command line will look something like 
 git clone https://github.com/...
 (where the ... indicates the rest of the correct url for this workshop).
 
