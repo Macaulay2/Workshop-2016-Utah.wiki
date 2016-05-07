@@ -1,4 +1,4 @@
-## Visualize Package
+# Visualize Package
 
 The goal of the package is to allow users to visualize various algebraic and combinatorial objects in the browser through Macaulay2.  The GitHub repository for the package is located at [https://github.com/b-stone/Visualize-M2](https://github.com/b-stone/Visualize-M2).
 
@@ -9,7 +9,7 @@ Group members:
 
 Workshop goals:
 
-# VisGraph
+### VisGraph
 1. Resize the svg canvas when the user resizes the browser window. (Completed 5/7.)
 2. Don't allow users to enter spaces or illegal characters when modifying names of vertices, since this will cause the graph constructor to not export correctly back to Macaulay2. (Completed 5/7.)
 3. Add option for the neighbors and connected edges of the selected vertex to be highlighted.
@@ -17,5 +17,5 @@ Workshop goals:
 5. Add isLeaf function which checks whether a selected vertex is a leaf.
 6. Complete visualize(Graph) documentation.
 
-# visPoset
+### visPoset
 1. Fix the error when trying to use non-numeric labels for vertices (can't compare the symbolic name to the numeric name).
