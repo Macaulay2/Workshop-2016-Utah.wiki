@@ -76,6 +76,7 @@ Informal social gatherings encouraged
 <td> Future of M2 & Closing (Finish between 17 and 17:30) </td>
 </tr>
 <tr>
+<td>18:00-?</td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
 <td> Dinner Together</td>
