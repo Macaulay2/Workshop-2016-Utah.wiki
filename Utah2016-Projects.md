@@ -18,7 +18,7 @@ Jay Yang
 Joao Santos
 
 #### [Visualize](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/Visualize)
-Brandon Stone  
+Branden Stone  
 Brett Barwick  
 Thomas Enkosky  
 
