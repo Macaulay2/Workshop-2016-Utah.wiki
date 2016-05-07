@@ -17,7 +17,7 @@ Justin Chen
 Jay Yang  
 Joao Santos
 
-#### Visualize
+#### [Visualize](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/Visualize)
 Brandon Stone  
 Brett Barwick  
 Thomas Enkosky  
