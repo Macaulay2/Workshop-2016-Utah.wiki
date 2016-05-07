@@ -47,14 +47,14 @@ Informal social gatherings encouraged
 <tr>
 <td>12:15-14:30</td>
 <td> Lunch  </td>
-<td> Lunch  </td>
+<td> Projects until 1pm and Free afternoon after  </td>
 <td> Lunch </td>
 <td> Lunch </td>
 </tr>
 <tr>
 <td>14:30-15:30</td>
 <td rowspan = 2> Projects</td>
-<td rowspan = 4> Free afternoon (timing here needs editing)</td>
+<td rowspan = 4> Free afternoon </td>
 <td> Presentations</td>
 <td> Presentations </td>
 </tr>
