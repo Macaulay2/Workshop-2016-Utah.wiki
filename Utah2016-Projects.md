@@ -1,5 +1,6 @@
 #### [Positive Characteristic](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/PosChar)
-Robert Walker  
+Robert Walker
+Emily Witt  
 David Bruce  
 Matthew Mastroeni  
 Daniel Hernandez  
