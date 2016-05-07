@@ -56,7 +56,7 @@ Informal social gatherings encouraged
 <td rowspan = 2> Projects</td>
 <td rowspan = 4> Free afternoon</td>
 <td> Presentations</td>
-<td rowspan = 2> Presentations </td>
+<td> Presentations </td>
 </tr>
 <tr>
 <td>15:30-16:15</td>
