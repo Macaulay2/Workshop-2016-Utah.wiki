@@ -79,7 +79,7 @@ Informal social gatherings encouraged
 </tr>
 <tr>
 <td> Dinner on your own </td>
-<td></td>
+<td> Dinner on your own </td>
 <td> Dinner Together</td>
 <td> Dinner on your own </td>
 </tr>
