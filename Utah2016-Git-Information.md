@@ -6,6 +6,7 @@ First check you have it:  go to a terminal and type which git to see if you have
 ## Using Git
 ### These steps only need to be done once. 
 Make a folder (like M2Utah2016) for this workshop using mkdir
+
 Go to the main github page for the workshop.  There you will see an url that starts with https://github.com/... Make a copy of this.  
 Change into the folder you made and type git clone and paste the url you copied and hit enter.  So your command line will look something like 
 git clone https://github.com/...
