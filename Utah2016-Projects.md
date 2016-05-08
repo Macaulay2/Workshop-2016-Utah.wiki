@@ -49,7 +49,7 @@
 * Ehsan Tavanfar  
 * Andrew Bydlon  
 
-####Random Polyhedra
+####Random Simplicial Complexes / Residual Intersections
 * David Eisenbud
 * Jay Yang  
 * Katie Ansaldi  
