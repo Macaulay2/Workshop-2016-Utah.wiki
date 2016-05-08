@@ -24,6 +24,10 @@
 * Brett Barwick  
 * Thomas Enkosky  
 
+#### [LinearPrograming](https://github.com/b-stone/LinearProgramming-M2)
+* Branden Stone  
+* Thomas Enkosky  
+
 ####PHCpack
 * Corey Harris  
 * Jeff Sommars  
