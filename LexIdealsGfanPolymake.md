@@ -32,3 +32,8 @@ Mike requested:
 * gfan: what weight gives you an initial ideal (probably already implemented, will check)
 
 We worked on updating PolymakeInterface's "LatticePoints" to polymake's new "LatticePointsGenerators".  End of day May 6: it is working but we need to change either the domain or codomain of the empty matrix to match Lineality Space
+
+##### To Do on Sunday:
+* We should also search for untested functions inside PolymakeInterface
+* Look for package exports
+* Mike requests
