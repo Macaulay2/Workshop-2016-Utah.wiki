@@ -20,5 +20,9 @@ Note that there is an attached M2 file from this session.
 
 * Note that it is actually possible for all of us to fix documentation, in particular.  Get a fork of M2, open the documentation.  Fix it and then do a Pull Request.  If you are not sure what all this GitHub stuff is about, we can help you here at the workshop, or you can ask in the Google Group.  
 
+* Making your own changes.  Fork it first, then clone (see GitHub instructions for cloning, this is the same as what we did for the workshop, you are just doing it for the whole system).  But even without that you can explore the structure and directories on the web in GitHub.  M2/Macaulay2 contains all non package M2, there is also a folder which is Packages and one of the Packages folders is "Macaulay2Doc".  ALL of the documentation (that is not in its own package) is in this folder.  You can search using emacs tags search or grep to find which file the file it is in.  Here is an example of using grep
+
+grep --color=never -nH -e "(symbol-,Set,Set)"
+
 
 
