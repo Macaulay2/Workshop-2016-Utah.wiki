@@ -54,7 +54,7 @@ Informal social gatherings encouraged
 <tr>
 <td>14:30-15:30</td>
 <td rowspan = 2> Projects</td>
-<td> Presentations </td>
+<td> Ask Dan & Mike </td>
 <td rowspan = 4> Free Afternoon </td>
 <td> Projects </td>
 </tr>
@@ -67,13 +67,13 @@ Informal social gatherings encouraged
 <td>16:15-16:45</td>
 <td> Break </td>
 <td> Break </td>
-<td> Presentations starting at 16:00</td>
+<td> Final Brief Presentations starting at 16:00</td>
 </tr>
 <tr>
 <td>16:45-18:00</td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Presentations, Future of M2 & Closing (Finish between 17 and 17:30) </td>
+<td> Ask Dan & Mike and Future of M2 (Finish between 17 and 17:30) </td>
 </tr>
 <tr>
 <td>18:00-?</td>
@@ -87,19 +87,13 @@ Informal social gatherings encouraged
 === Presentation Speakers ===
 
 * Sunday AM
-
-** Branden Stone: Visualize.m2
-
-
-Flash statements on the projects. 
+  * Branden Stone: Visualize.m2
+  * Flash statements on the projects. 
 
 * Monday AM
-
-**David Eisenbud -- Residual Intersections
+  *David Eisenbud -- Residual Intersections
 
 * Tuesday AM
-
-* Tuesday PM
 
 === Location ===
 
