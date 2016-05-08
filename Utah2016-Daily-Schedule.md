@@ -48,14 +48,13 @@ Informal social gatherings encouraged
 <td>12:15-14:30</td>
 <td> Lunch  </td>
 <td> Group Lunch in the Commons  </td>
-<td> Lunch </td>
+<td> Projects until 1pm </td>
 <td> Lunch </td>
 </tr>
 <tr>
 <td>14:30-15:30</td>
 <td rowspan = 2> Projects</td>
 <td> Presentations </td>
-<td> Ask Dan & Mike</td>
 <td> Projects </td>
 </tr>
 <tr>
@@ -95,8 +94,6 @@ Informal social gatherings encouraged
 
 
 Flash statements on the projects. 
-
-* Sunday PM
 
 * Monday AM
 
