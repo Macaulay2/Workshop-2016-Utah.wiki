@@ -20,3 +20,9 @@ chmod +x /usr/local/bin/polymake
 ### PolyhedralObjects and PolymakeInterface
 We updated both packages.  They are running successfully (install, no example errors, pass all checks) in Macaulay2 1.9 on Macs (Madeline and Dave) and also in Macaulay2 1.7 in Linux (Fordham Research Computing Cluster)
 
+#### About the property LatticePointsGenerators in PolymakeInterface
+
+This corresponds to the property LATTICE_POINTS_GENERATORS in Polymake:
+https://polymake.org/release_docs/2.14/polytope.html#Polytope_Rational__LATTICE_POINTS_GENERATORS
+In which the output is 3 matrices. One contains a list of points P, the second a list of rays R, and the third is a basis for the lineality space L. Then every point in the polyhedron can be expressed as p + \lambda R + \mu L, where entries of \lambda are non-negative integers and entries of \mu are integers.
+
