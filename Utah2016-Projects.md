@@ -21,7 +21,7 @@
 * Brett Barwick  
 * Thomas Enkosky  
 
-#### [LinearPrograming](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/LinearProgramming)
+#### [LinearProgramming](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/LinearProgramming)
 * Branden Stone  
 * Thomas Enkosky  
 
