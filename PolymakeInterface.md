@@ -32,3 +32,12 @@ We worked on updating PolymakeInterface's "LatticePoints" to polymake's new "Lat
 * search for untested functions inside PolymakeInterface
 * Look for package exports
 * Mike requests
+
+
+#####Binary functions from polymake
+*join_polytopes(P1,P2) -- construct a new polyhedron as the join of two given ones
+*minkowski_sum(P1,P2) -- produce minkowski sum of P1 and P2
+*product(P1,P2) -- constructs a new polytope as the product of the two polytopes
+*tensor(P1,P2) --Construct a new polytope as the convex hull of the tensor products of the vertices of two polytopes P1 and P2
+*wreath(P1,P2) -- Construct a new polytope as the wreath product of two input polytopes P1, P2.
+*intersection(P1,P2) -- Construct a new polytope as the intersection
