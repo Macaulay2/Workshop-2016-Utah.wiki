@@ -1,6 +1,8 @@
 # LinearProgramming Package
 
-The goal of the package is to implement linear programing methods such as the simplex method in M2. The GitHub repository for the package is located at [https://github.com/b-stone/LinearProgramming-M2](https://github.com/b-stone/LinearProgramming-M2).
+The goal of the package is to implement linear programing methods such as the simplex method in M2. The GitHub repository for the package is located at:
+
+[https://github.com/b-stone/LinearProgramming-M2](https://github.com/b-stone/LinearProgramming-M2).
 
 Group members:
 * Tom Enkosky
