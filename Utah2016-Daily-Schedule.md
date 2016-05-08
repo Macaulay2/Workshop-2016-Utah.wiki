@@ -47,24 +47,26 @@ Informal social gatherings encouraged
 <tr>
 <td>12:15-14:30</td>
 <td> Lunch  </td>
-<td> Projects until 1pm and Free afternoon after  </td>
+<td> Group Lunch in the Commons  </td>
 <td> Lunch </td>
 <td> Lunch </td>
 </tr>
 <tr>
 <td>14:30-15:30</td>
 <td rowspan = 2> Projects</td>
-<td rowspan = 4> Free afternoon </td>
+<td> Presentations </td>
 <td> Ask Dan & Mike</td>
 <td> Projects </td>
 </tr>
 <tr>
 <td>15:30-16:15</td>
 <td> Projects </td>
+<td> Projects </td>
 <td> Projects until 16:00 </td>
 </tr>
 <tr>
 <td>16:15-16:45</td>
+<td> Break </td>
 <td> Break </td>
 <td> Break </td>
 <td> Presentations starting at 16:00</td>
@@ -73,13 +75,14 @@ Informal social gatherings encouraged
 <td>16:45-18:00</td>
 <td> Projects </td>
 <td> Projects </td>
+<td> Projects </td>
 <td> Presentations, Future of M2 & Closing (Finish between 17 and 17:30) </td>
 </tr>
 <tr>
 <td>18:00-?</td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
-<td> Dinner Together</td>
+<td> Dinner on your own </td>
 <td> Dinner on your own </td>
 </tr>
 </table>
