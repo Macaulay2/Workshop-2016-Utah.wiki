@@ -1,18 +1,18 @@
 <b> Please use this page to post style (and find out and use) conventions for writing packages in Macaulay 2.</b>
 
 * General recommendations :
-** Any violation of the guide is allowed if it enhances readability.
-** The rules can be violated if there are strong personal objections against them.
+  * Any violation of the guide is allowed if it enhances readability.
+  * The rules can be violated if there are strong personal objections against them.
 
 * Naming conventions :
-** Names representing types must be nouns and written in mixed case starting with upper case.
-** Variable names must be in mixed case starting with lower case.
-** Names representing methods must be verbs and written in mixed case starting with lower case.
-** The prefix "is" should be used for Boolean variables and methods.
-** Abbreviations in names should be avoided.
+  * Names representing types must be nouns and written in mixed case starting with upper case.
+  * Variable names must be in mixed case starting with lower case.
+  * Names representing methods must be verbs and written in mixed case starting with lower case.
+  * The prefix "is" should be used for Boolean variables and methods.
+  * Abbreviations in names should be avoided.
 
 * Order of arguments:
-** Functions should take arguments in increasing order of complexity.  For example, if the 
+  * Functions should take arguments in increasing order of complexity.  For example, if the 
     arguments are an integer and a module, put the integer first.
 
 * Solutions to puzzles:
