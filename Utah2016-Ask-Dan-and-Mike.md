@@ -37,5 +37,16 @@ grep --color=never -rnH -e "(symbol-,*Set,*Set)" .
 
 * Discussion of style and color of the HTML.  If anyone is familiar/good/likes CSS, please consider taking on this problem. 
 
+* notify is a great function that tells you where files are being loaded from.  If you can't remember this function, look at the documentation for load.  Surely you can remember that function.  loadedFiles will tell you what files are loaded.  This can be really helpful to see what M2 is using.  
 
+* Cool new function in 1.9 called uninstallAllPackages() and that does just what you think it would.  It uninstalls all the locally defined packages. 
+
+* Set your editor to never use tabs.  Any positive number of spaces is fine, as long as you are consistent.  
+
+* Is there any documentation on taking a function and making it a method and then moving from method to package where it has documentation and tests.  It would be nice to have a documentation or video that actually shows each of these for a single function. 
+
+
+
+
+* git submodule update, git also has sourcetree on a mac --- this does submodule updates also, otherwise have to do it separately. 
 
