@@ -55,7 +55,7 @@ Informal social gatherings encouraged
 <td>14:30-15:30</td>
 <td rowspan = 2> Projects</td>
 <td rowspan = 4> Free afternoon </td>
-<td> Presentations</td>
+<td> Ask Dan & Mike</td>
 <td> Presentations </td>
 </tr>
 <tr>
