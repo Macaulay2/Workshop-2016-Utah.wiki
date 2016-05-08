@@ -94,7 +94,9 @@ Informal social gatherings encouraged
 Flash statements on the projects. 
 
 * Monday AM
+
 **David Eisenbud -- Residual Intersections
+
 * Tuesday AM
 
 * Tuesday PM
