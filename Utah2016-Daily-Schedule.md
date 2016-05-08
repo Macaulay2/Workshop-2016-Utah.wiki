@@ -87,8 +87,7 @@ Informal social gatherings encouraged
 === Presentation Speakers ===
 
 * Sunday AM
-
-Flash statements on the projects. 
+**Flash statements on the projects. 
 
 * Monday AM
 
