@@ -8,7 +8,7 @@
 * Mordechai Katzman  
 * Pedro Teixeira  
   
-#### [Gfan / Polymake](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/GfanPolymake)
+#### [polymake](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/polymake)
 * David Swinarski  
 * Madeline Brandt  
 
