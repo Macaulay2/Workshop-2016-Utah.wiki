@@ -24,5 +24,5 @@ We updated both packages.  They are running successfully (install, no example er
 
 This corresponds to the property LATTICE_POINTS_GENERATORS in Polymake:
 https://polymake.org/release_docs/2.14/polytope.html#Polytope_Rational__LATTICE_POINTS_GENERATORS
-In which the output is 3 matrices. One contains a list of points P, the second a list of rays R, and the third is a basis for the lineality space L. Then every point in the polyhedron can be expressed as p + \lambda R + \mu L, where entries of \lambda are non-negative integers and entries of \mu are integers.
+In which the output is 3 matrices. One contains a list of points P, the second a list of rays R, and the third is a basis for the lineality space L. Then every point in the polyhedron can be expressed as $p + \lambda R + \mu L$, where entries of $\lambda$ are non-negative integers and entries of $\mu$ are integers. There is a special parser for this type of output called parseLatticePointsGenerators.
 
