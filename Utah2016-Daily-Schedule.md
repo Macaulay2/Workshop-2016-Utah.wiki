@@ -87,6 +87,7 @@ Informal social gatherings encouraged
 === Presentation Speakers ===
 
 * Sunday AM
+
 ** Branden Stone -- Visualize.m2
 
 Flash statements on the projects. 
