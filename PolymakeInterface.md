@@ -2,6 +2,7 @@ May 6:
 
 Plan: Madeline and Dave will work on PolymakeInterface and PolyhedralObjects from the Wake Forest 2012 workshop. Justin and Roger will add new stuff to LexIdeals.  
 
+We emailed Josephine Yu and Diane Maclagan.  They plan to work on the gfan interface at the upcoming M2 workshop at Warwick, so we will not work on it at the Utah workshop.  
 
 The following info was copied and updated from the Wake Forest 2012 workshop wiki: 
 ### Running the Polymake interface on Mac
@@ -11,10 +12,12 @@ polymake [script_file]
 in the terminal to run a polymake script. However, this does not work on some Mac machines. If you have this problem, maybe you can try the following:
 
 1. Duplicate the file /Applications/polymake.app/Contents/MacOS/polymake.start into /Applications/polymake.app/Contents/MacOS/polymake.start2.
-2. Open the new file polymake.start2 with a text editor. Add "$@" (with quotation marks) to the end of the last line of the file. So the last line is now `$ResourcesDir/polymake/bin/polymake "$@"`.
-3. Create a new file named polymake in the directory /usr/local/bin/, type the following:
+2. Open the new file polymake.start2 with a text editor. Delete line 3, which says 
+`echo -ne "\033]0;polymake\007"`
+3. Still inside polymake.start2, add `"$@"` (with the quotation marks) to the end of the last line of the file. So the last line is now `$ResourcesDir/polymake/bin/polymake "$@"`.
+4. Create a new file named polymake in the directory /usr/local/bin/, type the following:
 /Applications/polymake.app/Contents/MacOS/polymake.start2 "$@"
-4. Open a terminal and type the following:
+5. Open a terminal and type the following:
 chmod +x /usr/local/bin/polymake
 
 ### PolyhedralObjects and PolymakeInterface
