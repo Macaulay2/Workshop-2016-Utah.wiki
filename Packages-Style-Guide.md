@@ -1,4 +1,5 @@
 <b> Please use this page to post style (and find out and use) conventions for writing packages in Macaulay 2.</b>
+This was taken from the 2014 Berkeley Workshop.  Please work on updating this for future uses!
 
 * General recommendations :
   * Any violation of the guide is allowed if it enhances readability.
