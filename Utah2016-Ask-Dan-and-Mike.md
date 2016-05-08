@@ -22,7 +22,20 @@ Note that there is an attached M2 file from this session.
 
 * Making your own changes.  Fork it first, then clone (see GitHub instructions for cloning, this is the same as what we did for the workshop, you are just doing it for the whole system).  But even without that you can explore the structure and directories on the web in GitHub.  M2/Macaulay2 contains all non package M2, there is also a folder which is Packages and one of the Packages folders is "Macaulay2Doc".  ALL of the documentation (that is not in its own package) is in this folder.  You can search using emacs tags search or grep to find which file the file it is in.  Here is an example of using grep
 
-grep --color=never -nH -e "(symbol-,Set,Set)"
+grep --color=never -rnH -e "(symbol-,Set,Set)" .   
+
+(r makes it go recursively and the . says this directory and all subdirectories), but this returns nothing.  So if we add some stars in, then it allows 0 or any number of spaces and we get what we need
+
+grep --color=never -rnH -e "(symbol-,*Set,*Set)" .  
+
+* I think there should be a function already, but you can't find it, first start with the types you think it should act on.  If it isn't there, it might not exist, but it could be in a package --- at this point go to the google group and ask.  
+  * It might be good to have an index somewhere with all the packages in it.  
+  * Search on the M2 webpage does search all of the packages as well as the main documentation, so this might be a good way to search.
+  * Discussion of making the big index an issue happened. 
+
+* KEY --- if you overload a method in a package that is already in the core, it will not show up in the current index, only in the package.  
+
+* Discussion of style and color of the HTML.  If anyone is familiar/good/likes CSS, please consider taking on this problem. 
 
 
 
