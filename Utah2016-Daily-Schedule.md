@@ -56,24 +56,24 @@ Informal social gatherings encouraged
 <td rowspan = 2> Projects</td>
 <td rowspan = 4> Free afternoon </td>
 <td> Ask Dan & Mike</td>
-<td> Presentations </td>
+<td> Projects </td>
 </tr>
 <tr>
 <td>15:30-16:15</td>
 <td> Projects </td>
-<td> Projects </td>
+<td> Projects until 16:00 </td>
 </tr>
 <tr>
 <td>16:15-16:45</td>
 <td> Break </td>
 <td> Break </td>
-<td> Future of M2 </td>
+<td> Presentations starting at 16:00</td>
 </tr>
 <tr>
 <td>16:45-18:00</td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Future of M2 & Closing (Finish between 17 and 17:30) </td>
+<td> Presentations, Future of M2 & Closing (Finish between 17 and 17:30) </td>
 </tr>
 <tr>
 <td>18:00-?</td>
