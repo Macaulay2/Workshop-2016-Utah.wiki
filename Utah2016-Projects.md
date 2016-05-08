@@ -8,14 +8,16 @@
 * Mordechai Katzman  
 * Pedro Teixeira  
   
-#### [Lex Ideals / Gfan / Polymake](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/LexIdealsGfanPolymake)
+#### [Gfan / Polymake](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/GfanPolymake)
 * David Swinarski  
 * Katie Ansaldi  
-* Roger Dellaca  
-* Madeleine Brandt  
-* Justin Chen  
+* Madeline Brandt  
 * Jay Yang  
 * Joao Santos
+
+#### [Lex Ideals](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/LexIdeals)
+* Roger Dellaca  
+* Justin Chen
 
 #### [Visualize](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/Visualize)
 * Branden Stone  
