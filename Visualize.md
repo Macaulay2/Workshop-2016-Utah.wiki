@@ -13,9 +13,9 @@ Group members:
 1. ~~Resize the svg canvas when the user resizes the browser window.~~ (Completed 5/7.)
 2. ~~Don't allow users to enter spaces or illegal characters when modifying names of vertices, since this will cause the graph constructor to not export correctly back to Macaulay2.~~ (Completed 5/7.)
 3. ~~Add option for the neighbors and connected edges of the selected vertex to be highlighted.~~ (Completed 5/8.)
-4. ~~Change "End Session" text to "Session Terminated" when user clicks to end the session and export the constructor back to Macaulay2.~~ (Completed 5/8.)
-5. Create workaround for 2000 character limit when exporting TikZ code to a javascript alert.
-6. Add isLeaf function which checks whether a selected vertex is a leaf.
+4. ~~Change "End Session" text to "Session Terminated" (with a red background for emphasis) when user clicks to end the session and export the constructor back to Macaulay2.~~ (Completed 5/8.)
+5. ~~Add numerical graph invariants (chromaticNumber, independenceNumber, etc).~~ (Completed 5/8)
+6. Create workaround for 2000 character limit when exporting TikZ code to a javascript alert.
 7. Complete visualize(Graph) documentation.
 
 ### visDigraph
