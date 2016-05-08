@@ -45,8 +45,4 @@ grep --color=never -rnH -e "(symbol-,*Set,*Set)" .
 
 * Is there any documentation on taking a function and making it a method and then moving from method to package where it has documentation and tests.  It would be nice to have a documentation or video that actually shows each of these for a single function. 
 
-
-
-
-* git submodule update, git also has sourcetree on a mac --- this does submodule updates also, otherwise have to do it separately. 
-
+* All of the things we've noted about making documentation and code changes apply to changing the main wiki as well --- fork, make changes, and submit a pull request.  
