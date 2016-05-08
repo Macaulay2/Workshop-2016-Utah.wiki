@@ -7,6 +7,9 @@ We emailed Josephine Yu and Diane Maclagan.  They plan to work on the gfan inter
 The following info was copied and updated from the Wake Forest 2012 workshop wiki: 
 
 
+### Running polymake on a Mac
+We updated these instructions from the Wake Forest 2012 workshop.  [Updated instructions](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/Running-polymake-on-a-Mac)
+
 ### PolyhedralObjects and PolymakeInterface
 We updated both packages.  They are running successfully (install, no example errors, pass all checks) in Macaulay2 1.9 on Macs (Madeline and Dave) and also in Macaulay2 1.7 in Linux (Fordham Research Computing Cluster)
 
