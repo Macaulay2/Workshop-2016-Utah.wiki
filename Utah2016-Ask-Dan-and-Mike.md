@@ -16,5 +16,9 @@ Note that there is an attached M2 file from this session.
 
 * For a matrix M_1 gives a vector in a free module because matrix is really a homomorphism of free modules and so M_blah is actually an element in the free module.  So this does not work the same when working with a mutable matrix.  The idea would be to implement code so that this notation for mutable matrices should return another mutable matrix that is the correct portion of the original.  They hoped someone would implement that.  
 
+* How do you put an issue in GitHub?  Go to the main Macaulay2/M2 and click on M2.  Click on the Issues tab.  Click on New Issue.  Put in a title, like Documentation for Set - Set.  Then type in the issue.  Make it as clear as possible to Dan and Mike.  
+
+* Note that it is actually possible for all of us to fix documentation, in particular.  Get a fork of M2, open the documentation.  Fix it and then do a Pull Request.  If you are not sure what all this GitHub stuff is about, we can help you here at the workshop, or you can ask in the Google Group.  
+
 
 
