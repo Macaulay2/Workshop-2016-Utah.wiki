@@ -90,8 +90,6 @@ Informal social gatherings encouraged
 
 * Monday AM
 
-* Monday PM
-
 * Tuesday AM
 
 * Tuesday PM
