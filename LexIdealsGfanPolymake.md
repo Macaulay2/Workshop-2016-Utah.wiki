@@ -24,7 +24,7 @@ We updated both packages.  They are running successfully (install, no example er
 
 This corresponds to the property LATTICE_POINTS_GENERATORS in Polymake:
 https://polymake.org/release_docs/2.14/polytope.html#Polytope_Rational__LATTICE_POINTS_GENERATORS
-In which the output is 3 matrices. One contains a list of points P, the second a list of rays R, and the third is a basis for the lineality space L. Then every point in the polyhedron can be expressed as $p + \lambda R + \mu L$, where entries of $\lambda$ are non-negative integers and entries of $\mu$ are integers. There is a special parser for this type of output called parseLatticePointsGenerators.
+In which the input is a polyhedron and the output is 3 matrices. One contains a list of points P, the second a list of rays R, and the third is a basis for the lineality space L. Then every lattice point in the polyhedron can be expressed as $p + \lambda R + \mu L$, where entries of $\lambda$ are non-negative integers and entries of $\mu$ are integers. There is a special parser for this type of output called parseLatticePointsGenerators.
 
 Mike requested: 
 * Hilbert basis (probably already implemented, we will check this)
@@ -34,6 +34,6 @@ Mike requested:
 We worked on updating PolymakeInterface's "LatticePoints" to polymake's new "LatticePointsGenerators".  End of day May 6: it is working but we need to change either the domain or codomain of the empty matrix to match Lineality Space
 
 ##### To Do on Sunday:
-* We should also search for untested functions inside PolymakeInterface
+* search for untested functions inside PolymakeInterface
 * Look for package exports
 * Mike requests
