@@ -49,7 +49,7 @@
 * Ehsan Tavanfar  
 * Andrew Bydlon  
 
-####Random Simplicial Complexes / Residual Intersections
+####Random Simplicial Complexes / Residual Intersections (https://github.com/Macaulay2/Workshop-2016-Utah/wiki/RandomSimplicialComplexes)
 * David Eisenbud
 * Jay Yang  
 * Katie Ansaldi  
