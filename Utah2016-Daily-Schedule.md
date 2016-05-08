@@ -90,10 +90,11 @@ Informal social gatherings encouraged
 
 ** Branden Stone -- Visualize.m2
 
+
 Flash statements on the projects. 
 
 * Monday AM
-
+**David Eisenbud -- Residual Intersections
 * Tuesday AM
 
 * Tuesday PM
