@@ -88,7 +88,7 @@ Informal social gatherings encouraged
 
 * Sunday AM
 
-** Branden Stone -- Visualize.m2
+** Branden Stone: Visualize.m2
 
 
 Flash statements on the projects. 
