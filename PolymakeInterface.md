@@ -7,7 +7,7 @@ We emailed Josephine Yu and Diane Maclagan.  They plan to work on the gfan inter
 Mike's requests: 
 * Hilbert basis (probably already implemented, we will check this)
 * Lattice points (was already implemented, not tested, polymake changed)
-* Triangulations of polytopes (does polymake just call TOPCOM? We can do this directly from M2)
+* Triangulations of polytopes (Does polymake just call TOPCOM for this? If so, should we just call TOPCOM  directly from M2?)
 * time polymake interface. Maybe this data will convince the polymake team to speed this up for us.
 
 ##### To do:
