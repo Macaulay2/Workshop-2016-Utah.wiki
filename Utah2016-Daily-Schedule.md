@@ -103,4 +103,4 @@ Flash statements on the projects.
 
 === Location ===
 
-Mathematica Building.  Start in Room 219
+Mathematics Building.  Start in Room 219
