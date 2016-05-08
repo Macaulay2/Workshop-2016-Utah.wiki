@@ -32,7 +32,7 @@ We worked on updating PolymakeInterface's "LatticePoints" to polymake's new "Lat
 #### Sunday, end of day update:
 Our major accomplishment was to add a function runPolymake(PolyhedralObject,PolyhedralObject,String):=(P,Q,binaryOperationName) which runs binaryOperationName(P,Q) in polymake.  For example, minkowski_sum(P,Q)
 
-
+We updated the documentation and added a few more tests.  
 
 
 
