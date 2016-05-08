@@ -30,6 +30,8 @@ Mike requested:
 * Hilbert basis (probably already implemented, we will check this)
 * Lattice points (was already implemented, not tested, polymake changed)
 * gfan: what weight gives you an initial ideal (probably already implemented, will check)
+* Triangulations of polytopes (does polymake just call TOPCOM? We can do this directly from M2)
+* time polymake interface. Maybe this data will convince the polymake team to speed this up for us.
 
 We worked on updating PolymakeInterface's "LatticePoints" to polymake's new "LatticePointsGenerators".  End of day May 6: it is working but we need to change either the domain or codomain of the empty matrix to match Lineality Space
 
