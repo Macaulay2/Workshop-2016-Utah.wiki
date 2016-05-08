@@ -10,10 +10,7 @@
   
 #### [Gfan / Polymake](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/GfanPolymake)
 * David Swinarski  
-* Katie Ansaldi  
 * Madeline Brandt  
-* Jay Yang  
-* Joao Santos
 
 #### [Lex Ideals](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/LexIdeals)
 * Roger Dellaca  
@@ -40,9 +37,7 @@
 * Claudiu Raicu  
 * Michael Perlman  
 * Eloísa Grifo  
-* Robert Krone  
-* Javier Carvajal  
-
+* Joao Santos 
 
 ####Projective maps / Section Rings
 * Karl Schwede  
@@ -53,3 +48,9 @@
 * Daniel Smolkin  
 * Ehsan Tavanfar  
 * Andrew Bydlon  
+
+####Random Polyhedra
+* David Eisenbud
+* Jay Yang  
+* Katie Ansaldi  
+* Robert Krone
