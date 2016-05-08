@@ -1,42 +1,40 @@
+* Katie Ansaldi  
 * Madeline Brandt 
 * Brett Barwick  
-* Adam Boocher  
+* Adam Boocher 
+* CJ Bott  
 * David Bruce  
 * Taylor Brysiewicz  
+* Andrew Bydlon 
 * Justin Chen
 * Roger Dellaca  
+* David Eisenbud 
 * Thomas Enkosky  
+* Eloísa Grifo  
 * Corey Harris   
+* Hamid Hassanzadeh  
 * Daniel Hernandez  
-* Mordechai Katzman  
+* Mordechai Katzman
+* Robert Krone  
 * Matthew Mastroeni 
 * Maral Mostafazadehfard  
+* Michael Perlman  
+* Cladiu Raicu
+* Joao Santos 
+* Karl Schwede  
 * Greg Smith  
+* Daniel Smolkin  
 * Jeff Sommars  
-* Branden Stone  
-* David Swinarski  
+* Branden Stone 
+* Benjamin Sung   
+* David Swinarski 
+* Ehsan Tavanfar 
 * Pedro Teixeira 
 * Jan Verschelde  
 * Robert Walker
 * Emily Witt 
-
-
-
-
-* Michael Perlman  
-* Eloísa Grifo  
-* Joao Santos 
-
-* Karl Schwede  
-* Hamid Hassanzadeh  
-* Maral Mostafazadehfard  
-* CJ Bott  
-* Benjamin Sung  
-* Daniel Smolkin  
-* Ehsan Tavanfar  
-* Andrew Bydlon  
-
-* David Eisenbud
 * Jay Yang  
-* Katie Ansaldi  
-* Robert Krone
+
+
+
+
