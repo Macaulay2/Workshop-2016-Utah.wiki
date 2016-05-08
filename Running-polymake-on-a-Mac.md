@@ -1,5 +1,3 @@
-### Running the Polymake interface on Mac
-
 The current Polymake interface assumes that you can run the command
 polymake [script_file]
 in the terminal to run a polymake script. However, this does not work on some Mac machines. If you have this problem, maybe you can try the following:
