@@ -11,8 +11,6 @@ Please fill this out before you leave the workshop!
 
 * [[Packages Style Guide]]
 
-* [[Utah2016 Bugs]]
-
 * [[Utah2016 "5 things I wish I knew"]]
 
 * [[Intro to Packages Documents]]
