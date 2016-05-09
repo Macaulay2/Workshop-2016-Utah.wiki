@@ -31,7 +31,7 @@
 * Jan Verschelde  
 * Taylor Brysiewicz  
 
-####[Complexes/Spectral Sequences]
+####[Complexes/Spectral Sequences](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/SpectralSequences)
 * Greg Smith  
 * Adam Boocher  
 * Claudiu Raicu  
