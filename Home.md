@@ -17,14 +17,14 @@ Please fill this out before you leave the workshop!
 
 * [[Intro to Packages Documents]]
 
-*[[Utah2016 Git Information]]
+* [[Utah2016 Git Information]]
 
-*[[Utah2016 Ask Dan and Mike]]
+* [[Utah2016 Ask Dan and Mike]]
 
-*[[Utah2016 Future of M2]]
+* [[Utah2016 Future of M2]]
 
-*[[Utah2016 Participants]]
+* [[Utah2016 Participants]]
 
-*[[Utah2016 About Salt Lake City & Travel Information]] 
+* [[Utah2016 About Salt Lake City & Travel Information]] 
 
 This is a wiki, so feel free to add useful information here.
