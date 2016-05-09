@@ -96,6 +96,8 @@ Informal social gatherings encouraged
 
 * Tuesday AM
   * DJ Bruce -- Numerical Betti Numbers
+  * Claudiu Raicu -- gl(m|n)-modules and Syzygies
+
 === Location ===
 
 Mathematics Building.  Start in Room 219
