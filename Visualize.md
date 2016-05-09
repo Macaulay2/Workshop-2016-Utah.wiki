@@ -14,8 +14,8 @@ Group members:
 2. ~~Don't allow users to enter spaces or illegal characters when modifying names of vertices, since this will cause the graph constructor to not export correctly back to Macaulay2.~~ (Completed 5/7.)
 3. ~~Add option for the neighbors and connected edges of the selected vertex to be highlighted.~~ (Completed 5/8.)
 4. ~~Change "End Session" text to "Session Terminated" (with a red background for emphasis) when user clicks to end the session and export the constructor back to Macaulay2.~~ (Completed 5/8.)
-5. ~~Add numerical graph invariants (chromaticNumber, independenceNumber, etc).~~ (Completed 5/8)
-6. Create workaround for 2000 character limit when exporting TikZ code to a javascript alert.
+5. ~~Add numerical graph invariants (chromaticNumber, independenceNumber, etc).~~ (Completed 5/8.)
+6. ~~Create workaround for 2000 character limit when exporting TikZ code to a javascript alert.~~ (Completed 5/8. Added clipboard.js functionality in the side menu to allow the user to copy the TikZ code from an <input> box to the clipboard.)
 7. Complete visualize(Graph) documentation.
 
 ### visDigraph
