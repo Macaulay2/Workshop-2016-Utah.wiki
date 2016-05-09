@@ -95,7 +95,7 @@ Informal social gatherings encouraged
   * Mike Stillman -- Betti Numbers
 
 * Tuesday AM
-
+  * DJ Bruce -- Numerical Betti Numbers
 === Location ===
 
 Mathematics Building.  Start in Room 219
