@@ -1,5 +1,8 @@
 There will be a Macaulay2 workshop at the University of Utah May 7-10, 2016 with the 6th and 11th serving as travel days.
 
+*[Utah2016 Workshop Survey](https://www.surveymonkey.com/r/R3LL3DD) 
+Please fill this out before you leave the workshop!
+
 *[[Utah2016 Announcement and Application]]
 
 *[[Utah2016 Daily Schedule]]
