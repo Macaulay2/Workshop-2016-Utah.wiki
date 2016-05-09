@@ -91,7 +91,8 @@ Informal social gatherings encouraged
   * Flash statements on the projects. 
 
 * Monday AM
-  *David Eisenbud -- Residual Intersections
+  * David Eisenbud -- Residual Intersections
+  * Mike Stillman -- Betti Numbers
 
 * Tuesday AM
 
