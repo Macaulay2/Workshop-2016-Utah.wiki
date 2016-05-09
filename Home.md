@@ -1,21 +1,21 @@
 There will be a Macaulay2 workshop at the University of Utah May 7-10, 2016 with the 6th and 11th serving as travel days.
 
-*[Utah2016 Workshop Survey](https://www.surveymonkey.com/r/R3LL3DD) 
+* [Utah2016 Workshop Survey](https://www.surveymonkey.com/r/R3LL3DD) 
 Please fill this out before you leave the workshop!
 
-*[[Utah2016 Announcement and Application]]
+* [[Utah2016 Announcement and Application]]
 
-*[[Utah2016 Daily Schedule]]
+* [[Utah2016 Daily Schedule]]
 
-*[[Utah2016 Projects]]
+* [[Utah2016 Projects]]
 
-*[[Packages Style Guide]]
+* [[Packages Style Guide]]
 
-*[[Utah2016 Bugs]]
+* [[Utah2016 Bugs]]
 
-*[[Utah2016 "5 things I wish I knew"]]
+* [[Utah2016 "5 things I wish I knew"]]
 
-*[[Intro to Packages Documents]]
+* [[Intro to Packages Documents]]
 
 *[[Utah2016 Git Information]]
 
