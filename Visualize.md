@@ -19,9 +19,11 @@ Group members:
 7. Complete visualize(Graph) documentation.
 
 ### visDigraph
-1. Add bootstrap side menu.
-2. Implement server communication with Macaulay2.
-3. Write boolean tests for digraphs.
+1. ~~Add bootstrap side menu.~~ (Completed 5/9.)
+2. ~~Implement server communication with Macaulay2.~~ (Completed 5/10.)
+3. ~~Write boolean tests for digraphs.~~ (Completed 5/10.)
 
 ### visPoset
 1. Fix the error when trying to use non-numeric labels for vertices (can't compare the symbolic name to the numeric name).
+2. ~~Integrate bootstrap side menu.~~ (Completed 5/9.)
+3. ~~Implement server communication with Macaulay2.~~ (Completed 5/9.)
