@@ -1,6 +1,6 @@
 ### 5 Things I wish I knew...
 
-####Adam Boocher
+#####Adam Boocher
 
 1. One can define a ring without "ideal"  e.g.  
 
