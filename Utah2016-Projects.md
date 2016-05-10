@@ -39,7 +39,7 @@
 * Eloísa Grifo  
 * Joao Santos 
 
-####Projective maps 
+####[Projective maps](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/RationalMaps)
 * Karl Schwede  
 * Hamid Hassanzadeh  
 * CJ Bott  
