@@ -37,3 +37,15 @@ We updated the documentation and added a few more tests.
 #### For future reference:
 Here is a documentation page that describes how to compute the faces of a given dimension
 https://polymake.org/doku.php/tutorial/face_lattice_tutorial
+
+#### End of workshop report
+We updated PolyhedralObjects and PolymakeInterface.  
+
+There are still some new functions from polymake that we'd like to add to the interface (faces of a specified dimension, triangulation).
+
+There is still room for more tests and documentation.
+
+Right now all the tests are working.  There are a few missing documentation tags.  
+
+Recommendation: try to add these functions by the end of the month, and then put the new PolymakeInterface.m2 on the M2 Packages website, replacing the really really old polyhedra package there, making sure this doesn't break anything else.  
+
