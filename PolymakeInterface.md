@@ -34,5 +34,6 @@ Our major accomplishment was to add a function runPolymake(PolyhedralObject,Poly
 
 We updated the documentation and added a few more tests.  
 
-
-
+#### For future reference:
+Here is a documentation page that describes how to compute the faces of a given dimension
+https://polymake.org/doku.php/tutorial/face_lattice_tutorial
