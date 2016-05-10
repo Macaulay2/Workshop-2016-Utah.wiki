@@ -100,6 +100,9 @@ Informal social gatherings encouraged
   * Dan Smolkin + Hamid Hassanzadeh -- Rational Maps (if time permits)
   * Dave Swinarski -- Vector partition functions (can skip if out of time)
 
+* Tuesday PM
+  * Taylor Brysiewicz and Corey Harris -- PHCpack
+
 === Location ===
 
 Mathematics Building.  Start in Room 219
