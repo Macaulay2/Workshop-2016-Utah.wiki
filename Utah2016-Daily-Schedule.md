@@ -97,6 +97,7 @@ Informal social gatherings encouraged
 * Tuesday AM
   * DJ Bruce -- Numerical Betti Numbers
   * Claudiu Raicu -- gl(m|n)-modules and Syzygies
+  * Daniel Smolkin -- Computing base loci
 
 === Location ===
 
