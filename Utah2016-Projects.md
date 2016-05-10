@@ -44,7 +44,6 @@
 * Hamid Hassanzadeh  
 * Maral Mostafazadehfard  
 * CJ Bott  
-* Benjamin Sung  
 * Daniel Smolkin  
 * Ehsan Tavanfar  
 * Andrew Bydlon  
