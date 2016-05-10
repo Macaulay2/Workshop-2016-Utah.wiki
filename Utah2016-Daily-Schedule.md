@@ -97,9 +97,8 @@ Informal social gatherings encouraged
 * Tuesday AM
   * DJ Bruce -- Numerical Betti Numbers
   * Claudiu Raicu -- gl(m|n)-modules and Syzygies
-  * Daniel Smolkin -- Computing base loci
-  * Dave Swinarski - Vector partition functions (can skip if out of time)
-  * Hamid Hassanzadeh + Dan Smolkin -- Rational Maps (if time permits)
+  * Dan Smolkin + Hamid Hassanzadeh -- Rational Maps (if time permits)
+  * Dave Swinarski -- Vector partition functions (can skip if out of time)
 
 === Location ===
 
