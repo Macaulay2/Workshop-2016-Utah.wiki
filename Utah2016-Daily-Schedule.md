@@ -98,7 +98,7 @@ Informal social gatherings encouraged
   * DJ Bruce -- Numerical Betti Numbers
   * Claudiu Raicu -- gl(m|n)-modules and Syzygies
   * Daniel Smolkin -- Computing base loci
-
+  * Dave Swinarski - Vector partition functions (can skip if out of time)
 === Location ===
 
 Mathematics Building.  Start in Room 219
