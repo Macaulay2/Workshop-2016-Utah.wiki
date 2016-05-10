@@ -39,12 +39,13 @@
 * Eloísa Grifo  
 * Joao Santos 
 
-####Projective maps / Section Rings
+####Projective maps 
 * Karl Schwede  
 * Hamid Hassanzadeh  
-* Maral Mostafazadehfard  
 * CJ Bott  
 * Daniel Smolkin  
+
+####Section Rings
 * Ehsan Tavanfar  
 * Andrew Bydlon  
 
