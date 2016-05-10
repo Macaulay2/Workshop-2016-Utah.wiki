@@ -54,3 +54,7 @@
 * Jay Yang  
 * Katie Ansaldi  
 * Robert Krone
+
+####[Hodge Numbers of Complete Intersections in Toric Varieties](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/Hodge-Numbers-of-Complete-Intersections-in-Toric-Varieties)
+* Mike Stillman
+* Benjamin Sung
