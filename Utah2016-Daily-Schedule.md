@@ -100,6 +100,7 @@ Informal social gatherings encouraged
   * Daniel Smolkin -- Computing base loci
   * Dave Swinarski - Vector partition functions (can skip if out of time)
   * Hamid Hassanzadeh + Dan Smolkin -- Rational Maps (if time permits)
+
 === Location ===
 
 Mathematics Building.  Start in Room 219
