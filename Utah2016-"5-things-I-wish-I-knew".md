@@ -11,3 +11,16 @@
             for i to 5 do print i;
 4.  There is clever power series code in hilbertSeries 
 
+#####  S. Hamid Hassanzadeh
+1. flatten  entries (Matrix): 
+ Turns Matrix into a list whereas the command "toList" is not working for Matrices.
+
+2.  (vars ambient ring J)_{0..(r-1)}:
+  Returns the first r variables of the ring in which the ideal J is living inside.
+
+3.  max(apply(L,zz->degree zz):
+ Returns the maximum degree among elements of a list L of polynomials :
+
+4. toList(apply(0..r-1,z->0):  
+ A list with r zeros: 
+
