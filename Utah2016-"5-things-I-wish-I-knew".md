@@ -11,6 +11,10 @@
             for i to 5 do print i;
 4.  There is clever power series code in hilbertSeries 
 
+5.  You don't need parentheses if you use spaces judiciously.  For example, the following two are the same:
+
+            first {{1,2,5},QQ[x,y]} /(i->i^2)  == (first {{1,2,5},QQ[x,y]})/(i->i^2)
+
 #####  S. Hamid Hassanzadeh
 1. flatten  entries (Matrix): 
  Turns Matrix into a list whereas the command "toList" is not working for Matrices.
