@@ -34,10 +34,12 @@
 ####[Complexes/Spectral Sequences](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/SpectralSequences)
 * Greg Smith  
 * Adam Boocher  
-* Claudiu Raicu  
-* Michael Perlman  
 * Eloísa Grifo  
 * Joao Santos 
+
+####[BGG/GLmn representations](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/BGG-GLmnReps)
+* Michael Perlman
+* Claudiu Raicu
 
 ####[Projective maps](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/RationalMaps)
 * Karl Schwede  
