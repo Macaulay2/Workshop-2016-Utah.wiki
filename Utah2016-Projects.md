@@ -37,7 +37,7 @@
 * Eloísa Grifo  
 * Joao Santos 
 
-####[BGG/GLmn representations](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/BGG-GLmnReps)
+####[BGG/GLmn representations](https://github.com/Macaulay2/Workshop-2016-Utah/wiki/BGG-and-GLmnReps)
 * Michael Perlman
 * Claudiu Raicu
 
