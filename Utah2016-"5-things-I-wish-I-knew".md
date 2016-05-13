@@ -15,6 +15,10 @@
 
             first {{1,2,5},QQ[x,y]} /(i->i^2)  == (first {{1,2,5},QQ[x,y]})/(i->i^2)
 
+6.  If you want to load something everytime that M2 loads, you should add a line to the init.m2 file.  I had trouble locating this file, but ultimately found it in Application\ Support /Macaulay2/  (On other machines it might be in Applications/Macaulay2/ 
+
+7.  
+
 #####  S. Hamid Hassanzadeh
 1. flatten  entries (Matrix): 
  Turns Matrix into a list whereas the command "toList" is not working for Matrices.
