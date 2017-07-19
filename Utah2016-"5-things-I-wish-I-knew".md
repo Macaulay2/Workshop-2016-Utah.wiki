@@ -19,7 +19,7 @@
 
 7.  If you want git to use emacs instead of vi then just use git 
 
-config --global core.editor emacs
+            config --global core.editor emacs
 
 #####  S. Hamid Hassanzadeh
 1. flatten  entries (Matrix): 
