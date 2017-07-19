@@ -17,7 +17,9 @@
 
 6.  If you want to load something everytime that M2 loads, you should add a line to the init.m2 file.  I had trouble locating this file, but ultimately found it in Application\ Support /Macaulay2/  (On other machines it might be in Applications/Macaulay2/ 
 
-7.  
+7.  If you want git to use emacs instead of vi then just use git 
+
+config --global core.editor emacs
 
 #####  S. Hamid Hassanzadeh
 1. flatten  entries (Matrix): 
